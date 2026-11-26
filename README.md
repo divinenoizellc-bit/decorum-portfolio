@@ -38,4 +38,6 @@ reviewed the evidence and wrote the verdict for every change. The craft demonstr
 
 ## Screenshots
 
-See [`screenshots/`](screenshots/) — district exteriors, interiors, day/night comparison, anchored venues.
+![DECORUM showcase](screenshots/decorum-showcase.png)
+
+See [`screenshots/`](screenshots/) for the full set — district exteriors, interiors, HUD/dialogue, lighting rigs, street dressing.
